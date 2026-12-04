@@ -1334,21 +1334,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
       terminal.appendChild(el);
       var spans = el.querySelectorAll('span');
       var lengths = line.parts.map(function (p) { return p.text.length; });
-      var totalLen = lengths.reduce(function (a, b) { return a + b; }, 0);
       var charIdx = 0;
       var cur = document.createElement('span');
       cur.className = 'cursor';
       el.appendChild(cur);
       function tick() {
-        if (charIdx >= totalLen) {
-          cur.remove();
-          lineIdx++;
-          setTimeout(typeLine, line.type === 'cmd' ? 450 : 280);
-          return;
-        }
         var acc = 0, i;
         for (i = 0; i < line.parts.length; i++) {
-          if (charIdx < acc + lengths[i]) {
+          if (charIdx <= acc + lengths[i]) {
             spans[i].textContent = line.parts[i].text.slice(0, charIdx - acc);
             charIdx++;
             setTimeout(tick, 13 + Math.random() * 22);
@@ -1357,6 +1350,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
           spans[i].textContent = line.parts[i].text;
           acc += lengths[i];
         }
+        /* Typing finished: pin the full text of every part so the final
+           character of each line is always painted. */
+        for (i = 0; i < line.parts.length; i++) {
+          spans[i].textContent = line.parts[i].text;
+        }
+        cur.remove();
+        lineIdx++;
+        setTimeout(typeLine, line.type === 'cmd' ? 450 : 280);
       }
       tick();
     }
