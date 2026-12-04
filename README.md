@@ -1,24 +1,43 @@
-# Madhav Chopra - System Engineer
+# Madhav Chopra - Senior Associate & Full-Stack Developer
+
+**Senior Associate · Full-Stack Developer & Python Specialist**
+
+5+ years of expertise in full-stack automation, system migrations and data engineering — leading cross-functional teams to streamline data extraction, sanitization and dynamic web application development.
+
+Live portfolio: [www.madhavchopra.one](https://www.madhavchopra.one) · [Download CV](output/Madhav_Chopra_CV.pdf)
 
 ## About Me
 
-Hi, I'm Madhav Chopra, a System Engineer and Full-Stack Automation Specialist based in Gurugram, India. I specialize in building efficient ETL pipelines, dynamic web applications, and robust Python-based automation architectures.
+I'm an experienced Python developer with 5 years of expertise in full-stack automation, system migrations and data engineering. I've had the privilege of working at **PwC India** and **Tata Consultancy Services** — architecting production-grade FastAPI backend solutions for enterprise projects, and leading high-stakes website migration initiatives with custom Python-based ETL pipelines for data extraction and dynamic sanitization using **BeautifulSoup** and **Polars**.
+
+**What I focus on:**
+- **ETL & Data Automation** — extraction, transformation and sanitization pipelines that scale
+- **Full-Stack Web Development** — dynamic applications with Python backends and React frontends
+- **Infrastructure & DevOps** — containerized, automated and hardened lab-to-production environments
+
+## Highlights
+
+- **5+** years of experience in full-stack automation, system migrations and data engineering
+- **50%** faster delivery timelines on website migration projects
+- **40%** manual QA time saved via automated SEO checking
+- **100%** data integrity across ETL pipelines
 
 ## Professional Experience
 
-### System Engineer @ Tata Consultancy Services
-**October 2024 - Present**
-- Hand-picked for the Rollout Team to lead high-stakes website migration initiatives
-- Engineered a robust migration automation suite using Polars and BeautifulSoup, slashing delivery timelines by 50% and doubling data processing throughput
-- Developed a custom SEO Checker script to dynamically validate migration accuracy, generating automated Excel reports that reduced manual QA time by 40%
-- Orchestrated the extraction and transformation of complex datasets, leveraging Pandas for dynamic data sanitization
+### Senior Associate @ PwC India
+**April 2026 - Present** · Gurugram, Haryana
+- Backend engineer specializing in the FastAPI ecosystem, delivering end-to-end backend solutions from initial design through deployment for projects including APMT and SEPS
+- Architected and delivered production-grade REST APIs using FastAPI for Adani's APMT and SEPS projects, providing complete backend support
+- Designed scalable backend architectures leveraging Pydantic for data validation and asyncio for high-throughput request handling
+- Collaborated closely with cross-functional teams to translate business requirements into technical solutions, maintaining high code quality and adherence to Agile best practices
 
-### System Engineer (Enhancement) @ Tata Consultancy Services
-**July 2021 - September 2024**
-- Spearheaded the end-to-end development of critical features utilizing ReactJS and Python
-- Led performance optimization initiatives to boost Core Web Vitals, increasing site performance and achieving WCAG accessibility compliance
-- Recognized as a "Presentation Hero" for exceptional stakeholder management
-- Collaborated with cross-functional teams to implement responsive front-end designs
+### System Engineer @ Tata Consultancy Services
+**July 2021 - April 2026** · Gurugram, Haryana
+- Hand-picked for the Rollout Team to lead high-stakes website migration initiatives for the Adecco client, architecting Python-based ETL pipelines for automated data extraction and dynamic sanitization with 100% data integrity
+- Engineered a migration automation suite using Polars, Pandas and BeautifulSoup, slashing delivery timelines by 50% and doubling data processing throughput
+- Developed a custom SEO Checker script to dynamically validate migration accuracy, generating automated Excel reports that reduced manual QA time by 40%
+- Built end-to-end critical features utilizing ReactJS and Python, delivering a modular, responsive and scalable codebase that improved user engagement across devices
+- Led performance optimization to boost Core Web Vitals and achieve WCAG accessibility compliance; recognized as a "Presentation Hero" for exceptional stakeholder management with international clients
 
 ## Technical Skills
 
@@ -26,48 +45,72 @@ Hi, I'm Madhav Chopra, a System Engineer and Full-Stack Automation Specialist ba
 - Python (3.12+)
 - JavaScript
 - SQL
-- C/C++
-- Bash
+- Bash / Shell
+- HTML5
+- CSS3
 
-### Frameworks & Libraries
+### Frameworks & Web
 - FastAPI
 - Django
 - ReactJS
+- Next.js
+- Pydantic
 - Selenium
 - Playwright
+- Beautiful Soup
 
-### Data & Machine Learning
+### Data & ML
 - Polars
 - Pandas
+- NumPy
 - Scikit-Learn
 - NLTK
+- Matplotlib
+- Seaborn
 - Jupyter
 
 ### Cloud & DevOps
 - Docker
-- Ansible
+- Docker Compose
+- Ansible (IaC)
 - Azure DevOps
-- Nginx
 - Git
+- Nginx
+- Linux Administration
+
+### Virtualization
+- Proxmox VE
+- LXC / LXD Containers
+- GPU Passthrough
+- Portainer
+
+### Core Engineering
+- uv (Package Management)
+- Multithreading
+- Asyncio
+- REST APIs
+- System Design
+- Agile
 
 ## Projects
 
-### Enterprise Dispatcher
-A modular Python automation system using uv. Features automated data ingestion (email extraction), MX validation, and SMTP orchestration with 99% delivery success.
+### SEO & Link Compliance Auditor
+Cross-platform desktop application for batch SEO auditing, built on Playwright for robust asynchronous scraping and dynamic content rendering.
+- Optimized runtime performance with an intelligent link caching system and URL normalization logic to eliminate redundant network requests
+- Developed a dual-interface system (CLI for CI/CD pipelines, Tkinter GUI for end users) supported by comprehensive Pytest coverage
+- Automated professional-grade Excel reports using Pandas and OpenPyxl with conditional formatting for instant analysis
 
-### SEO & Compliance Auditor
-Desktop app for batch SEO auditing using Playwright. Optimized runtime with intelligent link caching and includes a dual-interface (CLI & Tkinter).
+*Tools: Python, Playwright, Pandas, Tkinter, Pytest*
 
 ### Automated Infrastructure
-Enterprise-grade lab environment design. Deployed Ansible playbooks for LXC containers and managed services using Docker Compose and Portainer.
+Enterprise-grade lab environment designed and maintained for testing and deployment.
+- Deployed Ansible playbooks to automate configuration management across Linux LXC containers
+- Managed containerized services using Docker Compose and Portainer, ensuring high availability for client services
+- Hardened server security with UFW firewalls, SSH key-based authentication and reverse-proxy management via Nginx
 
-### Fake News Prediction
-Text classification model achieving 98.5% accuracy. Implemented NLP pipeline with NLTK and TF-IDF vectorization to detect misinformation.
+*Tools: Docker, Ansible, Bash, Linux (Ubuntu Server)*
 
-### Conway's Game of Life
-Interactive cellular automaton simulation. Built with Pygame allowing users to toggle cell states and control simulation speed in real-time.
-
-## Education & Certifications
+## Education & Credentials
 
 ### Bachelor of Technology
 Punjab Technical University | May 2021
@@ -79,19 +122,16 @@ Computer Science and Engineering
 - Star of the Month (TCS) - Apr 2022
 
 ### Certifications
-- Azure OpenAI & GenAI Models, Prompt Engineering
-- OpenEDG Python Professional
-- Azure DevOps Fundamentals
-- Linux Shell Scripting & Vim
-- Machine Learning (Stanford/Coursera)
+- **Generative AI & LLMs:** Azure OpenAI & GenAI Models, Prompt Engineering, Building Custom GPTs
+- **Data Science & ML:** OpenEDG Python Professional, Scikit-Learn, Pandas to Polars, Matlab ML
+- **Cloud & DevOps:** Azure DevOps Fundamentals (Udemy), DevOps Foundations, Git Essential Training
+- **Programming & Tools:** Linux Shell Scripting, JavaScript (ES6+), Vim, Machine Learning (Stanford/Coursera)
 
 ## Contact
 
-I am currently open to new opportunities. Whether you have a question about my automation stack or just want to say hi, I'll try my best to get back to you!
+I'm currently open to new opportunities. Whether you have a question about my automation stack, a migration that needs to happen, or just want to say hi — I'll do my best to get back to you!
 
-[Email Me](mailto:madhavchopra99@gmail.com)
-
-## Connect with Me
-
+- [Email](mailto:madhavchopra99@gmail.com)
+- [Phone](tel:+919888879197) - +91 98888 79197
 - [GitHub](https://github.com/madhavchopra99)
 - [LinkedIn](https://linkedin.com/in/madhavchopra99)
